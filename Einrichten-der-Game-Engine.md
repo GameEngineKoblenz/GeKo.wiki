@@ -16,7 +16,7 @@ Achtung: Je nach Internetverbindung kann der build einige Minuten dauern, da die
 Die Resources (Texturen, Sounds) müssen extra heruntergeladen werden. - wird noch geklärt)
 
 Wichtig: Da wir die einzelnen BUILD Ordner auf keinen Fall ins GIT einchecken sollten, liegt im Hauptordner des Repositories
-eine .gitignore Datei. Diese sorgt dafür, dass der Ordner ./sourceCode/BUILD nicht ins GIT geladen wird. Falls es weitere
+eine .gitignore Datei. Diese sorgt dafür, dass der Ordner ./BUILD nicht ins GIT geladen wird. Falls es weitere
 Ordner gibt, die nicht mit dem GIT synchronisiert werden sollen müssen die entsprechenden Pfade in der Datei ergänzt werden
 
 	
@@ -47,5 +47,5 @@ Achtung: Je nach Internetverbindung kann der build einige Minuten dauern, da die
 Die Resources (Texturen, Sounds) müssen extra heruntergeladen werden. - wird noch geklärt)
 
 Wichtig: Da wir die einzelnen BUILD Ordner auf keinen Fall ins GIT einchecken sollten, liegt im Hauptordner des Repositories
-eine .gitignore Datei. Diese sorgt dafür, dass der Ordner ./sourceCode/BUILD nicht ins GIT geladen wird. Falls es weitere
+eine .gitignore Datei. Diese sorgt dafür, dass der Ordner ./BUILD nicht ins GIT geladen wird. Falls es weitere
 Ordner gibt, die nicht mit dem GIT synchronisiert werden sollen müssen die entsprechenden Pfade in der Datei ergänzt werden
