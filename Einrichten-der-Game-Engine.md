@@ -37,6 +37,7 @@ Hinweis: Sollen für die Dokumentation Graphen erstellt werden muss Graphviz vor
 $ sudo apt-get graphviz
 
 Außerdem muss git installiert sein
+
 $ sudo apt-get install git 
 
 - Öffne Cmake (min. Version ist 2.8)
