@@ -1,6 +1,7 @@
 ###Anleitung unter Windows
 
 Hinweis: Sollen mit der Dokumentation Graphen erstellt werden muss Graphviz vorher auf dem System installiert sein und die entsprechende Option in CMake ausgewählt werden. (Download:http://www.graphviz.org/Download..php)
+Git muss installiert sein (GitHub for Windows o.ä. reicht nicht) (Download: http://git-scm.com/download/)
 
 - Öffne Cmake (min. Version ist 2.8)
 - Oben bei "Where is the source code" auf "Browse Source" und den heruntergeladenen Ordner auswählen  (den Ordner in dem diese Datei liegt - Er muss die CmakeLists.txt Datei enthalten)
@@ -32,7 +33,10 @@ Zwischendurch muss der sudo Befehl einmal mit dem Passwort bestätigt werden.
 Die benötigten Pakete wurden heruntergeladen und installiert.
 
 Hinweis: Sollen für die Dokumentation Graphen erstellt werden muss Graphviz vorher auf dem System installiert sein und die entsprechende Option in CMake ausgewählt werden.
-($ sudo apt-get graphviz)
+$ sudo apt-get graphviz
+
+Außerdem muss git installiert sein
+$ sudo apt-get install git 
 
 - Öffne Cmake (min. Version ist 2.8)
 - Oben bei "Where is the source code" auf "Browse Source" und den heruntergeladenen Ordner auswählen  (den Ordner in dem diese Datei liegt - Er muss die CmakeLists.txt Datei enthalten)
