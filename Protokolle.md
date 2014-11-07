@@ -40,4 +40,5 @@ Protokoll vom 06.11.2014
    -	Kevin arbeitet an den FBO’s weiter
    -	 Elli arbeitet an Assimp 
    -	Christopher hilft bei den Shadern
+   -    Jan soll Intel TBB in CMake einbinden
 
