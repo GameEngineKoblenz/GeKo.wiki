@@ -3,7 +3,8 @@
 Hinweis: Sollen mit der Dokumentation Graphen erstellt werden muss Graphviz vorher auf dem System installiert sein und die entsprechende Option in CMake ausgewählt werden. (Download:http://www.graphviz.org/Download..php)
 Graphviz muss der Path Variable hinzugefügt werden (z.B. der Pfad C:\Program Files (x86)\Graphviz2.38\bin;)
 
-[Hinzufügen eines Eintrags zur Path Variable](http://www.computerhope.com/issues/ch000549.htm)
+[So füge ich der Path Variable einen Eintrag hinzu](http://www.computerhope.com/issues/ch000549.htm)
+
 
 Git muss installiert sein (GitHub for Windows o.ä. reicht nicht) (Download: http://git-scm.com/download/)
 
