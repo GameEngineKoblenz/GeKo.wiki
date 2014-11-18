@@ -4,9 +4,9 @@
   - Bennenung der Shader-Dateien: RedShader/RedShader.vert
   - Getter: anstatt getCameraName() nur noch getName() 
   - Typen für Variablen:
-      o Normalen: vec3
-      o UV- Koordinaten: vec2
-      o Colorvektoren, Vertices etc.: vec4
+      - Normalen: vec3
+      - UV- Koordinaten: vec2
+      - Colorvektoren, Vertices etc.: vec4
  
 *Ordnerhierarchie in Geko-Graphics*
    - Ab nächster Woche sollen Ordner für die jeweils eigenen Projekte wie Kamera, Licht etc. angelegt werden
@@ -102,7 +102,7 @@
    - Marcel und Michi wollen sich außerdem um das Licht kümmern. 
 
 
-Protokoll vom 06.11.2014
+**Protokoll vom 06.11.2014**
 
    -	Kevin und Marcel erhalten einen Schlüssel für die Räume B319, CG-Labor, C208
    -	OpenGL-Debugger funktioniert noch nicht
