@@ -1,6 +1,6 @@
-Protokoll vom 13.11.14
+**Protokoll vom 13.11.14**
 
-Coding Style
+*Coding Style*
   - Bennenung der Shader-Dateien: RedShader/RedShader.vert
   - Getter: anstatt getCameraName() nur noch getName() 
   - Typen für Variablen:
@@ -8,49 +8,49 @@ Coding Style
       o UV- Koordinaten: vec2
       o Colorvektoren, Vertices etc.: vec4
  
-Ordnerhierarchie in Geko-Graphics
+*Ordnerhierarchie in Geko-Graphics*
    - Ab nächster Woche sollen Ordner für die jeweils eigenen Projekte wie Kamera, Licht etc. angelegt werden
    - Jan möchte sich bis dahin um die nötigen cmake Grundlagen kümmern, damit die Ordnerstrukturen auch in Visual          Studio richtig angezeigt werden.
 
-Assimp/ Szenegraph
+*Assimp/ Szenegraph*
    - Da es mit Assimp in Verbindung mit Eclipse noch Probleme gibt, konnte Ellie hatte Probleme nicht builden. 
    - Das Thema wurde erstmal vertagt
 
-Uniform Variablen
+*Uniform Variablen*
    - Wir können nun Uniform- Variablen verwenden und übergeben.
    - Wenn das Shader- System komplett fertig ist (inkl. dem Parsing-Ansatz), wird auch die Verwaltung der Uniform- Variablen nochmal überarbeitet.
 
-Debugging
+*Debugging*
    - Das Debugging funktioniert jetzt soweit.
    - Einträge aus dem Debug-Log können ausgelesen werden. 
    - Svenja wird das Debugging noch in eine eigene Klasse auslagern.
 
-Cmake
+*Cmake*
    - Jan hat eine Funktion eingerichtet mit der man den von Visual Studio verwendeten Compiler auf MinGW umstellen kann 
    - Graphviz funktioniert jetzt besser als zuvor. 
    - Das Einbinden von Intel TBB bereitet Probleme und funktioniert nur mit der 64bit- Version von MinGW
    - Wir einigen uns deshalb darauf vorerst die MinGW 64bit- Version vorauszusetzen.
 
-Texturen/Material
+*Texturen/Material*
    - Die Verwendung von Texturen funktioniert.
    - Es wurde der Vorschlag gemacht in der 2. Phase Physically Based Shading/ Rendering zur Darstellung verschiedener Materialien umzusetzen. Das Thema Material wurde deshalb auch zunächst zurückgestellt.
 
-Buffermanager
+*Buffermanager*
    - Die Kommunikation zwischen Szenegraph, Shader und Geometry (Buffer) funktioniert.
    - Das Rendern mit Normalen und UVs ist möglich.
    - Der Buffermangaer wird noch weiter ausgebaut z.B. durch Index-Buffer-Objekte
 
-FBO
+*FBO*
    - Die Verwendung von Screen- Filling- Quads und FBOs ist jetzt möglich
    - Letzte Probleme mit dem G- Buffer wurden geklärt, sodass dieser auch bald zur Verfügung stehen wird. 
 
-Input Mapping
+*Input Mapping*
    - Das Input Mapping funktioniert.
    - Es ist theoretisch möglich in die Szene rein- und wieder herauszuzoomen. Leider konnten wir auf Grund fehlender Uniform- Variablen bisher nur eine Textausgabe in der Konsole sehen.  
    - Bis nächste soll die Trackball-Funktion der Kamera vollständig implementiert sein
    - Außerdem sollen die Uniform-Variablen eingebunden werden, damit wir das Ganze auch auf dem Bildschirm sehen können.
 
-Mögliche Themen für die 2. Phase:
+*Mögliche Themen für die 2. Phase*
    - Es wurden mögliche Themen für die 2. Phase gesammelt und notiert wie viele sich für welches Thema interessieren würden.
    - Außerdem wurde noch geklärt was noch in der 1. Phase implementiert werden könnte/sollte.
 
@@ -82,12 +82,12 @@ Mögliche Themen für die 2. Phase:
 3. Teil: 
    - Editor / GUI / Text
    
-Sonstiges
-  - Maik vergibt an alle, die sich mit Git sicher fühlen, Rechte zur Verwaltung des Repositorys (dazu einfach bei Maik melden)
+*Sonstiges*
+   - Maik vergibt an alle, die sich mit Git sicher fühlen, Rechte zur Verwaltung des Repositorys (dazu einfach bei Maik melden)   
    - Die Ausarbeitungen sollen mit Latex verfasst werden.
    - Die Issues sollen mehr genutzt werden! (aktueller Status, Probleme etc.)
 
-Aufgaben für nächste Woche
+*Aufgaben für nächste Woche*
 
    - Alle: die Präsentationen und Protokolle ins neue Repo ("GameEngineKoblenz") übertragen
    - Ellie kümmert sich noch einmal um Assimp
