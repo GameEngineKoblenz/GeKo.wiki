@@ -55,36 +55,32 @@ Mögliche Themen für die 2. Phase:
    - Außerdem wurde noch geklärt was noch in der 1. Phase implementiert werden könnte/sollte.
 
 1. Teil:
-- Normal Mapping
-- Deferred Shading
-- Skybox
-- Ressourcenmanager
-- Shadermanager
-
-
+   - Normal Mapping
+   - Deferred Shading
+   - Skybox
+   - Ressourcenmanager
+   - Shadermanager
 2. Teil:
-- Partikelsystem (Feuer, Rauch, etc)  9
-- Beleuchtungszyklen (Tag/Nacht)  9
-- Post Processing (SSAO, GodRay, Bloom,...) 8
-- Physik / Kollisionerkennung / (GPGPU)  7
-- Schatten (Shadow Mapping)   7
-- physically-based Shading (Material)  6
-- KI      6
-- Wasser     5
-- Gameplay / Entity-Component-System  3
-- Animation     3
-- Anti Aliasing     2
-- Sound      2
-- Level of Detail / Große Welten  2
-- Netzwerk / Speichersystem   1
-- (WebGL)     1
-- Scriptsprache     0
-- Softbodies / (Fell)    0
-- (real-time-Global-Illumination)
-
-
+   - Partikelsystem (Feuer, Rauch, etc)  9
+   - Beleuchtungszyklen (Tag/Nacht)  9
+   - Post Processing (SSAO, GodRay, Bloom,...) 8
+   - Physik / Kollisionerkennung / (GPGPU)  7
+   - Schatten (Shadow Mapping)   7
+   - physically-based Shading (Material)  6
+   - KI      6
+   - Wasser     5
+   - Gameplay / Entity-Component-System  3
+   - Animation     3
+   - Anti Aliasing     2
+   - Sound      2
+   - Level of Detail / Große Welten  2
+   - Netzwerk / Speichersystem   1
+   - (WebGL)     1
+   - Scriptsprache     0
+   - Softbodies / (Fell)    0
+   - (real-time-Global-Illumination)
 3. Teil: 
-- Editor / GUI / Text
+   - Editor / GUI / Text
    
 Sonstiges
   - Maik vergibt an alle, die sich mit Git sicher fühlen, Rechte zur Verwaltung des Repositorys (dazu einfach bei Maik melden)
@@ -104,8 +100,6 @@ Aufgaben für nächste Woche
    - Svenja und Niklas bearbeiten weiter das Thema Debugging/ Logging
    - Lisa und Madeleine vervollständigen ihre Trackball-Funktion (inkl. Uniforms)
    - Marcel und Michi wollen sich außerdem um das Licht kümmern. 
-
-
 
 
 Protokoll vom 06.11.2014
