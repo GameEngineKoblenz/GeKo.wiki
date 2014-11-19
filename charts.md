@@ -1,5 +1,5 @@
 ### Input und Kamera
-![](http://www.directupload.net/file/d/3811/eigga93l.png)
+![](http://www.directupload.net/file/d/3811/eigga93l_png.htm)
 
 ### Core-Diskussion
 ![](http://s14.directupload.net/images/141106/79wq8pzo.png)
