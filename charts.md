@@ -1,5 +1,5 @@
 ### Input und Kamera
-![](http://s14.directupload.net/images/141119/m9mxrok3.png)
+![](http://s14.directupload.net/images/141120/6mshi3yp.png)
 
 ### Core-Diskussion
 ![](http://s14.directupload.net/images/141106/79wq8pzo.png)
