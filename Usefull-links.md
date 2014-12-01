@@ -35,6 +35,9 @@ Feel free to extend this list.
 #### Anti Aliasing
 * [High Quality Temporal Supersampling](https://de45xmedrsdbp.cloudfront.net/Resources/files/TemporalAA_small-59732822.pdf)
 
+#### Particles
+* [Unreal Engine Particle System](https://docs.unrealengine.com/latest/INT/Videos/Player/index.html?series=PLZlv_N0_O1gYDLyB3LVfjYIcbBe8NqR8t)
+
 #Animation 
 * [Procedural Animation](http://blog.wolfire.com/2014/05/GDC-2014-Procedural-Animation-Video)
 
