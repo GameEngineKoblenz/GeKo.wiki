@@ -2,7 +2,7 @@
 ![](http://fs1.directupload.net/images/141128/rce6379z.png)
 
 ### Input und Kamera
-![](http://s14.directupload.net/images/141120/6mshi3yp.png)
+![](http://fs1.directupload.net/images/141207/ii298a7m.png)
 
 ### Core-Diskussion
 ![](http://s14.directupload.net/images/141106/79wq8pzo.png)
