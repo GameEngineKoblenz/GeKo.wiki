@@ -37,6 +37,7 @@ Feel free to extend this list.
 
 #### Particles
 * [Unreal Engine Particle System](https://docs.unrealengine.com/latest/INT/Videos/Player/index.html?series=PLZlv_N0_O1gYDLyB3LVfjYIcbBe8NqR8t)
+* [Compute Shader](http://web.engr.oregonstate.edu/~mjb/cs557/Handouts/compute.shader.1pp.pdf)
 
 #Animation 
 * [Procedural Animation](http://blog.wolfire.com/2014/05/GDC-2014-Procedural-Animation-Video)
