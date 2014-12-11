@@ -42,6 +42,9 @@ Feel free to extend this list.
 #Animation 
 * [Procedural Animation](http://blog.wolfire.com/2014/05/GDC-2014-Procedural-Animation-Video)
 
+#AI
+* [A*-Algorithm-Tutorial](http://ai-depot.com/Tutorial/PathFinding.html)
+
 # Shader
 
 #### ShaderPipeline
