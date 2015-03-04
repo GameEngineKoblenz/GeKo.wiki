@@ -1,4 +1,4 @@
-Wir verwenden TinyXML 2 für das Verwalten von XML Dateien.
+Wir verwenden TinyXML 2 für das Verwalten von XML Dateien: https://github.com/leethomason/tinyxml2
 
 ###Nützliche Links:
 http://www.grinninglizard.com/tinyxml2docs/
